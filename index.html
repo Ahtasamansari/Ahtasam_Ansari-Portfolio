@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahtasam Portfolio</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+  <script defer src="portfolio.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="left">Ahtasam Ansari</div>
+      <div class="right">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="/about/about.html">About</a></li>
+          <li><a href="">Services</a></li>
+          <li><a href="https://github.com/Ahtasamansari">Projects</a></li>
+          <li><a href="tel:917465917072">Contact Me</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  
+
+  <section class="firstSection">
+    <div class="LeftSection">
+      <h1>Hi, My Name is <span id="purple">Ahtasam Ansari</span></h1>
+      <p>And I am a passionate <span id="element"></span></p>
+    </div>
+    <div class="RightSection">
+      <img class="mainImg" src="/image/My_pic.jpg" alt="Developer Image" />
+    </div>
+  </section>
+
+  <hr />
+
+  <section class="secondsection">
+    <span class="gray">What I have done so far</span>
+    <h1>Work Experience</h1>
+
+    <div class="box">
+      <div class="verticle">
+        <img class="img-top" src="/image/html.png" alt="HTML Developer" />
+        <div class="verticleTitle">HTML Developer (2025)</div>
+      </div>
+
+      <div class="verticle">
+        <img class="verticle-desc" src="/image/css.png" alt="CSS Developer" />
+        <div class="verticle1">CSS Developer (2025)</div>
+      </div>
+
+      <div class="verticle">
+        <img class="javaimg" src="/image/javascript.png" alt="JS Developer" />
+        <div class="javatitle">JavaScript Developer (2025)</div>
+      </div>
+
+      <div class="verticle">
+        <img class="reactimg" src="/image/Raect.webp" alt="React Developer" />
+        <div class="racttitle">React Developer (2025)</div>
+      </div>
+    </div>
+  </section>
+<footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h2>Ahtasam Ansari</h2>
+      <p>Front-end Developer passionate about building modern websites and UIs.</p>
+      <a href="/resume.pdf/Ahtasam_Ansari_Resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+
+    <div class="footer-section links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="https://github.com/Ahtasamansari">Projects</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:">ahtasamansari977@gmail.com</a></p>
+      <p>Phone: <a href="tel:">+917465917072</a></p>
+    </div>
+
+    <div class="footer-section social">
+      <h3>Follow Me</h3>
+      <div class="social-icons">
+        <a href="https://github.com/Ahtasamansari"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/ahtasam-ansari-374151247/"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/ahtasam__/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Ahtasam Ansari. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- Typed.js CDN -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Frontend Enthusiast', 'Tech Explorer'],
+      typeSpeed: 60,
+      backSpeed: 30,
+      loop: true,
+    });
+  </script>
+</body>
+</html>

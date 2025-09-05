@@ -1,0 +1,302 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: rgb(50, 93, 122);
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  background-color: rgb(18, 18, 62);
+  padding: 0 40px;
+}
+
+nav .left {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: rgb(109, 109, 221);
+  font-size: 1.05rem;
+}
+
+.firstSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 80px 0;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.LeftSection {
+  flex: 1;
+  font-size: 2.5rem;
+  line-height: 1.5;
+}
+
+.LeftSection p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+
+.RightSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.RightSection img {
+  max-width: 70%;
+  height: 500px;
+  width: 500px;
+  border-radius:50%;
+ 
+}
+
+#purple {
+  color: blueviolet;
+}
+
+#element {
+  color: rgb(92, 244, 244);
+  font-weight: bold;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: rgb(156, 38, 38);
+  margin: 40px auto;
+  width: 80%;
+}
+
+.secondsection {
+  max-width: 90vw;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.secondsection h1 {
+  margin: 10px 0;
+  font-size: 2rem;
+}
+
+.gray {
+  color: rgb(109, 109, 221);
+  font-size: 1.2rem;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.verticle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.verticle img {
+  height: 50px;
+  border-radius: 5px;
+}
+
+.verticleTitle,
+.verticle1,
+.javatitle,
+.racttitle {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-align: center;
+}
+
+footer {
+  background-color: rgb(249, 58, 249);
+  padding: 30px 40px;
+  color: black;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.footer p {
+  font-size: 1rem;
+}
+
+
+/* FOOTER */
+.main-footer {
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 60px 20px 20px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1 1 220px;
+}
+
+.footer-section h2,
+.footer-section h3 {
+  color: #f93af9;
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section li {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: #00d1ff;
+}
+
+.social-icons a {
+  font-size: 20px;
+  color: white;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #00d1ff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #f93af9;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #c823c8;
+}
+
+
+
+/* Project/Skills Hover Effects */
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 60px;
+  padding: 40px 0;
+}
+
+.verticle {
+  background-color: #1e1e3f;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  width: 200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.verticle img {
+  height: 80px;
+  transition: transform 0.4s ease;
+  margin-bottom: 15px;
+}
+
+.verticleTitle,
+.verticle1,
+.javatitle,
+.racttitle {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #00ffff;
+}
+
+.verticle:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.2);
+  background-color: #292961;
+}
+
+.verticle:hover img {
+  transform: scale(1.2) rotate(3deg);
+}
+
